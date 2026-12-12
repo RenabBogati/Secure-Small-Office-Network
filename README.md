@@ -1,42 +1,30 @@
-# Network & Security Labs
+# Secure Small-Office Network
 
-A portfolio of practical networking labs and study materials covering Cisco switching and routing, traffic analysis, access control, and network security.
+A Cisco Packet Tracer network-segmentation and security project focused on separating staff, server, and guest traffic and applying controls to reduce unauthorized access between network zones.
 
-## Projects
+## Project goals
 
-### Cisco Networking Labs
+- Segment staff, server, and guest devices into separate VLANs.
+- Use access control lists (ACLs) to restrict inter-VLAN traffic to approved flows.
+- Enable DHCP snooping to help prevent rogue DHCP services.
+- Apply switch port security to limit unauthorized devices on access ports.
+- Verify expected connectivity and denied traffic in Packet Tracer.
 
-Hands-on Packet Tracer topologies, configuration notes, and exercise guides covering:
+## Design and verification
 
-- VLANs, trunking, STP, and EtherChannel
-- Static routing, RIP, OSPF, EIGRP, and BGP
-- Frame Relay and route redistribution
-- ACLs, NAT/PAT, HSRP, PPP, VoIP, and IPsec
+- [Network design](docs/small-office-design.md) — zones, traffic policy, and security controls.
+- [Verification record](docs/verification.md) — test cases and evidence status.
 
-Start with the lab directories below and open `.pkt` files in [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer).
+## Project files
 
-### [Network Traffic Analysis](network-traffic-analysis/)
+The numbered directories contain Packet Tracer labs, command notes, and course exercise material covering VLANs, routing, ACLs, DHCP-related security concepts, and other networking topics. These are supporting practice materials; they are not the dedicated small-office topology.
 
-An offline Nmap and Wireshark study with sample `.pcapng` captures for comparing TCP, UDP, and SCTP scan traffic. The folder includes a concise guide and the original notes supplied with the captures.
+The custom small-office `.pkt` file, device configurations, and verification screenshots are not currently included. The design and verification pages distinguish the project summary from evidence available in this repository.
 
-## Cisco lab directories
+## Tools and concepts
 
-| Directory | Topics |
-|---|---|
-| `2.Switching.and.VLANs/` | VLANs, trunking, STP, EtherChannel, and switching |
-| `3.Routing/` | Static routing, RIP, OSPF, and EIGRP |
-| `4.Frame.Relay/` | Point-to-point and multipoint Frame Relay |
-| `5.Advanced.Routing/` | Multi-area OSPF, BGP, summarization, and redistribution |
-| `6.Access.Lists/` | Standard and extended ACLs |
-| `7.NAT.and.PAT/` | Network and port address translation |
-| `8.SuperLab/` | Combined practical network scenario |
-| `9.BONUS/` | HSRP, Layer 3 EtherChannel, PPP, VoIP, and IPsec |
-| `archive/` | Original Cisco lab ZIP |
+Cisco Packet Tracer · VLANs · inter-VLAN routing · ACLs · DHCP snooping · switch port security · connectivity testing
 
-## Skills practiced
+## Safety and scope
 
-- Cisco IOS configuration and troubleshooting
-- IP addressing, VLAN segmentation, and inter-VLAN routing
-- Dynamic and static routing
-- Packet capture inspection and protocol analysis
-- Traffic filtering, NAT/PAT, and network hardening
+This is a contained learning project. Use simulated or explicitly authorized equipment only.
